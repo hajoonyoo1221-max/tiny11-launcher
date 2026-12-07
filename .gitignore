@@ -1,0 +1,18 @@
+.gradle/
+build/
+local.properties
+.idea/
+.kotlin/
+*.iml
+.qemu_download/
+
+# QEMU 파일은 get_qemu.py 로 받으므로 올리지 않음
+app/src/main/jniLibs/
+app/src/main/assets/qemu/
+
+# gradle 폴더는 wrapper 만 올림 (캐시 제외)
+gradle/*
+!gradle/wrapper/
+
+*.iso
+*.img
