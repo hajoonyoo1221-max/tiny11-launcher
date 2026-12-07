@@ -39,3 +39,4 @@
 - QEMU 는 GPLv2 입니다. 앱을 배포하려면 라이선스 의무를 지켜야 합니다.
 - Tiny11 은 제3자가 수정한 Windows 이미지입니다. Windows 라이선스는 본인 책임입니다.
 "# tiny11-launcher" 
+"# tiny11-launcher" 
